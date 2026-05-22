@@ -1,0 +1,10 @@
+#moveButton {
+    background-color: black;
+    color: rgb(15, 173, 185);
+    padding: 10px 20px;
+    border: 3px dashed blue;
+    border-radius: 10px;
+    font-size: 16px;
+    cursor: pointer;
+}
+
