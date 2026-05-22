@@ -66,4 +66,16 @@
 // })
 
 
+
+// make the button move when the mouse gets close
 document.querySelector('#moveButton')
+
+.addEventListener('mouseover', () => {
+
+    // move the button to a random horizontal position
+    document.querySelector('#moveButton').style.position = 'absolute'
+
+    document.querySelector('#moveButton').style.left =
+        Math.random() * 500 + 'px'
+
+})
