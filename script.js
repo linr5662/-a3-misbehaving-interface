@@ -1,0 +1,68 @@
+// // ruifeng-lin 
+
+// // ruifenglin
+
+// // ruifeng lin
+
+
+// // incorrect camelCase
+// function loadbutton(){}
+
+// // correct camelCase
+// function loadbutton(){}
+
+
+// // * cmd/ctrl + shift + i
+
+
+// // print hello in the console
+// console.log('hello')
+
+// //assign a value to a new variable
+// let blahblahblah = 4
+
+// // how do i print blahblahblah to the console?
+// console.log(blahblahblah)
+
+// // make a if statement
+// // check if blahblahblah is equal to 4
+// if (blahblahblah == 6){
+//     // if blahblahblah (4) is equal to 6
+//     // do this thing
+//     console.log("it equal four")
+// } else {
+//     // if blahblahblah (4) is not equal to 6
+//     // do this thing
+//     console.log ('blahblahblah is not equal to 6')
+// }
+
+
+
+// if (blahblahblah  > 2){
+//     console.log ('blahblahblah is bigger than 2')
+// }
+
+
+// let counter = 0
+
+// document.addEventListener('keydown',(event) => {
+//     //print the data from the key event
+//      console.log(event.key)
+//      if (event.key == ' '){
+        
+//         if(counter == 4){
+//             console.log ('yay')
+//         }
+
+//         // add 1 to our counter's value
+//         counter = counter +1
+//         console.log(counter)
+
+//      }
+// })
+
+// document.querySelector('button').addEventListener('click', () => {
+//     console.log('button clicked')
+// })
+
+
