@@ -148,5 +148,6 @@ button.addEventListener('mouseover', () => {
 
 })
 
-// find the button
-const button = document.querySelector('#moveButton')
+button.addEventListener('click', () => {
+    alert("Nothing actually happened ")
+})
