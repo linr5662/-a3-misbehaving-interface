@@ -14,3 +14,9 @@
     color: red;
     font-family: cursive;
 }
+
+#agreeText {
+    font-size: 30px;
+    font-family: cursive;
+    color: rgb(101, 10, 10);
+}
