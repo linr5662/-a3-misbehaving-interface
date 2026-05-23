@@ -117,3 +117,18 @@ slider.addEventListener('input', () => {
 
 // find yes-no menu
 const menu = document.querySelector('#choiceMenu')
+
+// when user changes selection
+menu.addEventListener('change', () => {
+
+    if (menu.value === 'Yes') {
+        menu.value = 'No'
+    } 
+    else if (menu.value === 'No') {
+        menu.value = 'Yes'
+    } 
+    else {
+        menu.value = 'Yes'
+    }
+
+})
