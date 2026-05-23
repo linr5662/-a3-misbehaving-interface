@@ -147,3 +147,6 @@ button.addEventListener('mouseover', () => {
     button.style.transform = 'scale(1.5)'
 
 })
+
+// find the button
+const button = document.querySelector('#moveButton')
