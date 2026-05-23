@@ -79,3 +79,7 @@ document.querySelector('#moveButton')
         Math.random() * 500 + 'px'
 
 })
+
+// find the element
+const textInput = document.querySelector('#textInput')
+
