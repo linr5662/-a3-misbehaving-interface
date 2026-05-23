@@ -143,4 +143,7 @@ button.addEventListener('mouseover', () => {
     button.style.backgroundColor =
         'rgb(' + Math.random()*255 + ',' + Math.random()*255 + ',200)'
 
+    // random size
+    button.style.transform = 'scale(1.5)'
+
 })
