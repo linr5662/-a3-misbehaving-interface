@@ -80,6 +80,13 @@ document.querySelector('#moveButton')
 
 })
 
-// find the element
+// find the text element
 const textInput = document.querySelector('#textInput')
 
+// replace whatever the user types
+textInput.addEventListener('input', () => {
+
+    // force the input to say "nope"
+    textInput.value = 'nope'
+
+})
