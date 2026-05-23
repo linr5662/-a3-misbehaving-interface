@@ -133,21 +133,18 @@ menu.addEventListener('change', () => {
 
 })
 
-// find button
 const button = document.querySelector('#moveButton')
 
-// when mouse hovers the button
+// escape behavior
 button.addEventListener('mouseover', () => {
-
-    // random color
-    button.style.backgroundColor =
-        'rgb(' + Math.random()*255 + ',' + Math.random()*255 + ',200)'
-
-    // random size
-    button.style.transform = 'scale(1.5)'
-
+    button.style.position = 'absolute'
+    button.style.left = Math.random() * 500 + 'px'
+    button.style.top = Math.random() * 300 + 'px'
 })
 
+// vanish behavior
 button.addEventListener('click', () => {
-    alert("Nothing actually happened ")
+    setTimeout(() => {
+        button.style.display = 'none'
+    }, 500)
 })
