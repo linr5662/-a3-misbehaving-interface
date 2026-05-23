@@ -87,6 +87,6 @@ const textInput = document.querySelector('#textInput')
 textInput.addEventListener('input', () => {
 
     // force the input to say "nope"
-    textInput.value = 'nope'
+    textInput.value = 'You cannot do anything'
 
 })
