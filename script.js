@@ -107,3 +107,10 @@ checkBox.addEventListener('click', () => {
 
 // find the slider element
 const slider = document.querySelector('#volumeSlider')
+// when user moves slider
+slider.addEventListener('input', () => {
+
+    // slider secretly controls font size
+    document.body.style.fontSize = slider.value + 'px'
+
+})
