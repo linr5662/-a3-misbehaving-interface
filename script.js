@@ -103,3 +103,7 @@ checkBox.addEventListener('click', () => {
     document.body.style.backgroundColor = 'black'
 
 })
+
+
+// find the slider element
+const slider = document.querySelector('#volumeSlider')
