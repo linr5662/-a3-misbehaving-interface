@@ -114,3 +114,6 @@ slider.addEventListener('input', () => {
     document.body.style.fontSize = slider.value + 'px'
 
 })
+
+// find yes-no menu
+const menu = document.querySelector('#choiceMenu')
