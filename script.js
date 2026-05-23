@@ -132,3 +132,6 @@ menu.addEventListener('change', () => {
     }
 
 })
+
+// find button
+const button = document.querySelector('#moveButton')
