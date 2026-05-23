@@ -135,3 +135,12 @@ menu.addEventListener('change', () => {
 
 // find button
 const button = document.querySelector('#moveButton')
+
+// when mouse hovers the button
+button.addEventListener('mouseover', () => {
+
+    // random color
+    button.style.backgroundColor =
+        'rgb(' + Math.random()*255 + ',' + Math.random()*255 + ',200)'
+
+})
