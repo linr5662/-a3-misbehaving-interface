@@ -93,3 +93,10 @@ textInput.addEventListener('input', () => {
 
 // find the checkbox
 const checkBox = document.querySelector('#checkBox')
+
+// uncheck the box when clicked
+checkBox.addEventListener('click', () => {
+
+    checkBox.checked = false
+
+})
