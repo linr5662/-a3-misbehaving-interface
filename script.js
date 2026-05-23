@@ -99,4 +99,6 @@ checkBox.addEventListener('click', () => {
 
     checkBox.checked = false
 
+    document.body.style.backgroundColor = 'black'
+
 })
