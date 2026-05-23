@@ -90,3 +90,6 @@ textInput.addEventListener('input', () => {
     textInput.value = 'You cannot do anything'
 
 })
+
+// find the checkbox
+const checkBox = document.querySelector('#checkBox')
