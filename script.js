@@ -148,3 +148,29 @@ button.addEventListener('click', () => {
         button.style.display = 'none'
     }, 500)
 })
+
+
+
+
+// find the title
+const title = document.querySelector('#title')
+
+// fake messages
+const messages = [
+    'Everything is fine 🙂',
+    'Do not trust this page 😈',
+    'Nothing works correctly',
+    'You clicked the wrong thing',
+    'The interface is lying'
+]
+
+// change title every second
+setInterval(() => {
+
+    // random message
+    const randomIndex =
+        Math.floor(Math.random() * messages.length)
+
+    title.innerText = messages[randomIndex]
+
+}, 1000)
