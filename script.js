@@ -153,3 +153,12 @@ button.addEventListener('click', () => {
 
 // find the title
 const title = document.querySelector('#title')
+
+// fake title
+const messages = [
+    'Hi, nice to meet you',
+    'Do not trust this page',
+    'This is a interesting page',
+    'You clicked the wrong thing',
+    'HAHAHAHA'
+]
