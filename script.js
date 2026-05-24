@@ -162,3 +162,12 @@ const messages = [
     'You clicked the wrong thing',
     'HAHAHAHA'
 ]
+
+// change title every second
+setInterval(() => {
+    const randomIndex =
+        Math.floor(Math.random() * messages.length)
+
+    title.innerText = messages[randomIndex]
+
+}, 1000)
