@@ -132,3 +132,42 @@ menu.addEventListener('change', () => {
     }
 
 })
+
+const button = document.querySelector('#moveButton')
+
+// escape behavior
+button.addEventListener('mouseover', () => {
+    button.style.position = 'absolute'
+    button.style.left = Math.random() * 500 + 'px'
+    button.style.top = Math.random() * 300 + 'px'
+})
+
+// vanish behavior
+button.addEventListener('click', () => {
+    setTimeout(() => {
+        button.style.display = 'none'
+    }, 500)
+})
+
+
+
+// find the title
+const title = document.querySelector('#title')
+
+// fake title
+const messages = [
+    'Hi, nice to meet you',
+    'Do not trust this page',
+    'This is a interesting page',
+    'You clicked the wrong thing',
+    'HAHAHAHA'
+]
+
+// change title every second
+setInterval(() => {
+    const randomIndex =
+        Math.floor(Math.random() * messages.length)
+
+    title.innerText = messages[randomIndex]
+
+}, 1000)
