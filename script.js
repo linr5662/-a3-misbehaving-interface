@@ -90,3 +90,45 @@ textInput.addEventListener('input', () => {
     textInput.value = 'You cannot do anything'
 
 })
+
+// find the checkbox
+const checkBox = document.querySelector('#checkBox')
+
+// uncheck the box when clicked
+checkBox.addEventListener('click', () => {
+
+    checkBox.checked = false
+
+    // change the page colour
+    document.body.style.backgroundColor = 'black'
+
+})
+
+
+// find the slider element
+const slider = document.querySelector('#volumeSlider')
+// when user moves slider
+slider.addEventListener('input', () => {
+
+    // slider secretly controls font size
+    document.body.style.fontSize = slider.value + 'px'
+
+})
+
+// find yes-no menu
+const menu = document.querySelector('#choiceMenu')
+
+// when user changes selection
+menu.addEventListener('change', () => {
+
+    if (menu.value === 'Yes') {
+        menu.value = 'No'
+    } 
+    else if (menu.value === 'No') {
+        menu.value = 'Yes'
+    } 
+    else {
+        menu.value = 'Yes'
+    }
+
+})

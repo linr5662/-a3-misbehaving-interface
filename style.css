@@ -8,8 +8,15 @@
     cursor: pointer;
 }
 
+/*change the textInput font*/
 #textInput {
     font-size: 24px;
     color: red;
     font-family: cursive;
+}
+
+#agreeText {
+    font-size: 30px;
+    font-family: cursive;
+    color: rgb(101, 10, 10);
 }
